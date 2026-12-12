@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 720 200" width="720" height="200" role="img" aria-label="通知隱私示意：訊息內容、傳送者名稱、大頭貼依序隱藏後通知的樣子">
+<title>通知隱私示意：訊息內容、傳送者名稱、大頭貼依序隱藏後通知的樣子</title>
+<style>
+text{font-family:'PingFang TC','Microsoft JhengHei','Noto Sans TC','Noto Sans CJK TC',system-ui,sans-serif;fill:#1B1C20}
+.b{font-weight:700} .m{fill:#55565E} .p{fill:#2C6E67} .w{fill:#fff} .t{fill:#C8452F}
+.a{animation-iteration-count:infinite;animation-timing-function:cubic-bezier(.2,.8,.2,1);animation-fill-mode:both}
+.v3{animation-name:v3;animation-duration:12s}@keyframes v3{0%,15%{opacity:1}18%,90%{opacity:0}93%,100%{opacity:1}}.h3{animation-name:h3;animation-duration:12s}@keyframes h3{0%,15%{opacity:0}18%,90%{opacity:1}93%,100%{opacity:0}}.g3{animation-name:g3;animation-duration:12s}@keyframes g3{0%,15%{opacity:1}18%,90%{opacity:0}93%,100%{opacity:1}}.n3{animation-name:n3;animation-duration:12s}@keyframes n3{0%,15%{transform:translateX(20px)}18%,90%{transform:translateX(0)}93%,100%{transform:translateX(20px)}}.v2{animation-name:v2;animation-duration:12s}@keyframes v2{0%,38%{opacity:1}41%,90%{opacity:0}93%,100%{opacity:1}}.h2{animation-name:h2;animation-duration:12s}@keyframes h2{0%,38%{opacity:0}41%,90%{opacity:1}93%,100%{opacity:0}}.g2{animation-name:g2;animation-duration:12s}@keyframes g2{0%,38%{opacity:1}41%,90%{opacity:0}93%,100%{opacity:1}}.n2{animation-name:n2;animation-duration:12s}@keyframes n2{0%,38%{transform:translateX(20px)}41%,90%{transform:translateX(0)}93%,100%{transform:translateX(20px)}}.v1{animation-name:v1;animation-duration:12s}@keyframes v1{0%,61%{opacity:1}64%,90%{opacity:0}93%,100%{opacity:1}}.h1{animation-name:h1;animation-duration:12s}@keyframes h1{0%,61%{opacity:0}64%,90%{opacity:1}93%,100%{opacity:0}}.g1{animation-name:g1;animation-duration:12s}@keyframes g1{0%,61%{opacity:1}64%,90%{opacity:0}93%,100%{opacity:1}}.n1{animation-name:n1;animation-duration:12s}@keyframes n1{0%,61%{transform:translateX(20px)}64%,90%{transform:translateX(0)}93%,100%{transform:translateX(20px)}}
+@media (prefers-reduced-motion:reduce){.a{animation:none!important}.h1,.h2,.h3{opacity:0}}
+</style>
+<rect x="1" y="1" width="718" height="198" rx="22" fill="#FAF8F4" stroke="#DAD6CE" stroke-width="2"/>
+<text x="34" y="44" class="m" font-size="13">通知會顯示什麼，三樣可以分開隱藏</text>
+<rect x="30" y="64" width="400" height="104" rx="20" fill="#FFFFFF" stroke="#DAD6CE"/>
+<g class="a v1"><circle cx="76" cy="116" r="26" fill="#2F4BA0"/><text x="76" y="124" text-anchor="middle" class="w b" font-size="22">小</text></g>
+<g class="a h1"><circle cx="76" cy="116" r="26" fill="#D2ECE7"/><path d="M62 122c0-9 6-16 14-16s14 7 14 16zM64 108l3-9 6 6zM88 108l-3-9-6 6z" fill="#2C6E67"/></g>
+<text class="a v2 b" x="118" y="108" font-size="17">小順</text><text class="a h2 b" x="118" y="108" font-size="17">看看</text>
+<text class="a v3 m" x="118" y="136" font-size="15">晚上要一起吃飯嗎？</text><text class="a h3 m" x="118" y="136" font-size="15">你收到了 1 則訊息</text>
+<text x="398" y="96" text-anchor="end" class="m" font-size="12">現在</text>
+<text x="470" y="89" font-size="15">大頭貼</text>
+<rect x="622" y="72" width="46" height="26" rx="13" fill="#DAD6CE"/><rect class="a g1" x="622" y="72" width="46" height="26" rx="13" fill="#2C6E67"/>
+<circle class="a n1" cx="635" cy="85" r="9" fill="#fff"/><text x="470" y="127" font-size="15">傳送者名稱</text>
+<rect x="622" y="110" width="46" height="26" rx="13" fill="#DAD6CE"/><rect class="a g2" x="622" y="110" width="46" height="26" rx="13" fill="#2C6E67"/>
+<circle class="a n2" cx="635" cy="123" r="9" fill="#fff"/><text x="470" y="165" font-size="15">訊息內容</text>
+<rect x="622" y="148" width="46" height="26" rx="13" fill="#DAD6CE"/><rect class="a g3" x="622" y="148" width="46" height="26" rx="13" fill="#2C6E67"/>
+<circle class="a n3" cx="635" cy="161" r="9" fill="#fff"/>
+</svg>
